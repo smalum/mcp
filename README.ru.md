@@ -1,6 +1,6 @@
 # Smalum MCP для Cursor
 
-Удалённый MCP-сервер [Smalum](https://smalum.ru): облачные диаграммы (BPMN, DFD, Struct, Infra, UML и др.) через агента Cursor.
+Удалённый MCP-сервер [Smalum](https://smalum.ru): облачные диаграммы (BPMN, DFD, Hierarchical Structure, Infrastructure, UML, Mermaid и др.) через агента Cursor.
 
 Нужен тариф **PRO** (или временный gift MCP). Подключение — **OAuth** (ключ в конфиг не копируется). Ручной `sm_mcp_…` из кабинета остаётся запасным путём.
 

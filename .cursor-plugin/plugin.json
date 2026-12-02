@@ -1,7 +1,7 @@
 {
   "name": "smalum",
   "version": "1.0.0",
-  "description": "Smalum MCP: read and write cloud diagrams (BPMN, DFD, Struct, Infra, UML, …) via OAuth. Requires an active Smalum PRO plan.",
+  "description": "Smalum MCP: read and write cloud diagrams (BPMN, DFD, Hierarchical Structure, Infrastructure, UML, Mermaid) via OAuth. Requires an active Smalum PRO plan.",
   "author": {
     "name": "Smalum",
     "email": "support@smalum.ru"
