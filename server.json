@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.smalum/mcp",
+  "title": "Smalum",
+  "description": "Remote MCP for Smalum cloud diagrams (BPMN, DFD, Struct, Infra, UML). OAuth; requires PRO.",
+  "repository": {
+    "url": "https://github.com/smalum/mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.smalum.io/mcp"
+    }
+  ]
+}

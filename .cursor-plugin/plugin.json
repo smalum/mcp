@@ -1,0 +1,22 @@
+{
+  "name": "smalum",
+  "version": "1.0.0",
+  "description": "Smalum MCP: read and write cloud diagrams (BPMN, DFD, Struct, Infra, UML, …) via OAuth. Requires an active Smalum PRO plan.",
+  "author": {
+    "name": "Smalum",
+    "email": "support@smalum.ru"
+  },
+  "homepage": "https://smalum.io",
+  "repository": "https://github.com/smalum/mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "smalum",
+    "diagrams",
+    "bpmn",
+    "dfd",
+    "oauth",
+    "cursor"
+  ],
+  "logo": "assets/logo.png"
+}
